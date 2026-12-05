@@ -55,6 +55,6 @@
     "vitest": "^3.2.4"
   },
   "dependencies": {
-    "t-state": "^10.0.1"
+    "t-state": "^11.0.0"
   }
 }
